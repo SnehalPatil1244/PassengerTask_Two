@@ -1,0 +1,24 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <app-passenger-count
+            [checkInCount]="checkInArr.length"
+            [TotalCount]="PassArr.length"
+            ></app-passenger-count>
+            <div class="card">
+                <div class="card-body">
+                    <div class="list-group">
+                        <li class="list-group-item" *ngFor="let pass of PassArr">{{pass.fullname}}</li>
+
+                    </div>
+                </div>
+            </div>
+            <div *ngFor="let pass of PassArr; trackBy : trackByFun">
+            <app-passenger-card
+            [passobj]="pass"
+            ></app-passenger-card>
+            </div>
+
+        </div>
+    </div>
+</div>

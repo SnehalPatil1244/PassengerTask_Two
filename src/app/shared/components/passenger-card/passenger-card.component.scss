@@ -1,0 +1,25 @@
+.form-control:disabled{
+    background-color: transparent;
+    opacity: 1;
+    border: transparent;
+}
+
+.fullnamecontrol{
+    position: relative;
+}
+
+ .fullnamecontrol::after{
+        content: '';
+        width: 15px;
+        height: 15px;
+        background-color: red;
+        position: absolute;
+        top: 11px;
+        left: -16px;
+        border-radius: 50%;
+    }
+
+
+.fullnamecontrol.checkedIn::after{
+    background-color: yellowgreen;
+}
